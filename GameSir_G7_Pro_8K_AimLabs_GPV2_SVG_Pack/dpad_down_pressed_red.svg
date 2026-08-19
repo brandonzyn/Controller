@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="34" height="56" viewBox="0 0 34 56">
+<defs>
+
+<filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+  <feGaussianBlur stdDeviation="4.2" result="blur"/>
+</filter>
+<filter id="glowSoft" x="-80%" y="-80%" width="260%" height="260%">
+  <feGaussianBlur stdDeviation="6.5" result="blur"/>
+</filter>
+
+</defs>
+
+<circle cx="17" cy="39" r="17" fill="#ff3448" opacity="0.48" filter="url(#glowSoft)"/>
+<circle cx="17" cy="39" r="13" fill="#ff3448" opacity="0.24"/>
+<circle cx="17" cy="39" r="13" fill="none" stroke="#ff5364" stroke-width="2.4" opacity="0.86"/>
+
+</svg>

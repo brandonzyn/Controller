@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="121" viewBox="0 0 88 121">
+<defs>
+
+<filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+  <feGaussianBlur stdDeviation="4.2" result="blur"/>
+</filter>
+<filter id="glowSoft" x="-80%" y="-80%" width="260%" height="260%">
+  <feGaussianBlur stdDeviation="6.5" result="blur"/>
+</filter>
+
+</defs>
+
+<path d="M 6 13 C 29 5, 62 8, 78 24 L 76 35 C 54 26, 30 25, 6 30 Z" fill="#ff3448" opacity="0.22"/>
+<path d="M 6 13 C 29 5, 62 8, 78 24 L 76 35 C 54 26, 30 25, 6 30 Z" fill="none" stroke="#ff3448" stroke-width="11" opacity="0.38" filter="url(#glowSoft)" stroke-linejoin="round"/>
+<path d="M 6 13 C 29 5, 62 8, 78 24 L 76 35 C 54 26, 30 25, 6 30 Z" fill="none" stroke="#ff5364" stroke-width="4" opacity="0.96" stroke-linejoin="round"/>
+
+</svg>

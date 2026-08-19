@@ -1,0 +1,21 @@
+Component,Width,Height,Top,Left,Neutral/Connected SVG,Pressed/Disconnected SVG,Notes
+Controller Base,750,630,,,base.svg,disconnected.svg,Use base.svg for Connected and disconnected.svg for Disconnected
+Left Trigger,88,121,68,182,,lt-pressed.svg,Neutral trigger is already in base
+Right Trigger,88,121,68,480,,rt-pressed.svg,Neutral trigger is already in base
+Left Bumper,170,61,88,142,,lb-pressed.svg,Leave Neutral State Image URL blank
+Right Bumper,170,61,88,424,,rb-pressed.svg,Leave Neutral State Image URL blank
+PS/Guide Button,0,0,0,0,,,Recommended: leave disabled; optional guide-pressed.svg is included
+Player Indicator,48,48,255,353,p1.svg / p2.svg / p3.svg / p4.svg,,All four are transparent
+Start Button,33,33,140,428,,menu-pressed.svg,Leave Neutral State Image URL blank
+Select Button,33,33,140,290,,switcher-pressed.svg,Leave Neutral State Image URL blank
+Left Thumbstick,83,83,165,181,stick.svg,stick-pressed.svg,
+Right Thumbstick,83,83,256,412,stick.svg,stick-pressed.svg,
+A/Cross Button,48,48,221,503,a.svg,a-pressed.svg,
+B/Circle Button,48,48,181,545,b.svg,b-pressed.svg,
+X/Square Button,48,48,181,464,x.svg,x-pressed.svg,
+Y/Triangle Button,48,48,139,503,y.svg,y-pressed.svg,
+D-Pad,110,111,245,240,,,Parent only
+D-Pad Up,34,56,1,38,,up-pressed.svg,Leave Neutral State Image URL blank
+D-Pad Down,34,56,56,38,,down-pressed.svg,Leave Neutral State Image URL blank
+D-Pad Left,56,34,39,0,,left-pressed.svg,Leave Neutral State Image URL blank
+D-Pad Right,56,34,39,55,,right-pressed.svg,Leave Neutral State Image URL blank
